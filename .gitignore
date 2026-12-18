@@ -1,0 +1,155 @@
+
+
+# ==========================================
+# 1. BIẾN MÔI TRƯỜNG & BẢO MẬT (NEVER COMMIT)
+# ==========================================
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+!**/.env.example
+!.env.example
+
+# ==========================================
+# 2. NODE.JS & NPM (Backend Express + Frontend Web)
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json.backup
+
+# ------------------------------------------
+# Backend (Node.js + Express.js)
+# ------------------------------------------
+backend/dist/
+backend/build/
+backend/logs/
+backend/**/*.log
+backend/**/*.pid
+backend/coverage/
+backend/.nyc_output/
+
+# Upload/tạm thời do server sinh ra (nếu có)
+backend/uploads/
+backend/tmp/
+
+# ------------------------------------------
+# Frontend (React + Vite + TailwindCSS)
+# ------------------------------------------
+frontend/build/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.tsbuildinfo
+frontend/.eslintcache
+frontend/coverage/
+*.local
+
+# Frontend editor files
+.vscode/*
+!.vscode/extensions.json
+
+# ==========================================
+# 3. ANDROID NATIVE & GRADLE (Kotlin DSL / Java - Mobile App)
+# ==========================================
+
+# ------------------------------------------
+# Gradle & Build
+# ------------------------------------------
+mobile/.gradle/
+mobile/**/build/
+mobile/build/
+mobile/buildSrc/build/
+
+# Local SDK / environment configuration
+mobile/local.properties
+
+# Kotlin compiler cache
+mobile/.kotlin/
+
+# Native / CMake build
+mobile/.cxx/
+mobile/.externalNativeBuild/
+
+# Android Studio captures & profiling
+mobile/captures/
+mobile/**/*.hprof
+
+# ------------------------------------------
+# Build Output Artifacts
+# ------------------------------------------
+mobile/**/*.apk
+mobile/**/*.aab
+mobile/**/*.ap_
+mobile/**/*.dex
+mobile/**/output-metadata.json
+
+# ------------------------------------------
+# Signing & Sensitive Config - NEVER COMMIT
+# ------------------------------------------
+mobile/**/*.keystore
+mobile/**/*.jks
+mobile/**/*.p12
+mobile/**/*.pem
+mobile/**/key.properties
+mobile/**/keystore.properties
+mobile/local.properties
+
+# Firebase / Google services
+mobile/**/google-services.json
+
+# Crashlytics / Fabric
+mobile/**/fabric.properties
+mobile/**/crashlytics.properties
+mobile/**/crashlytics-build.properties
+
+# ------------------------------------------
+# IntelliJ module files
+# ------------------------------------------
+mobile/**/*.iml
+
+# ------------------------------------------
+# Lint / Test Reports
+# ------------------------------------------
+mobile/**/lint/
+mobile/**/reports/
+mobile/**/test-results/
+
+# ==========================================
+# 4. HỆ THỐNG & IDE (VS Code, Android Studio, IntelliJ)
+# ==========================================
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 5. DOCKER DATA & LOGS
+# ==========================================
+pgdata/
+pgdata_new/
+*.log
+
+# ==========================================
+# 6. PYTHON & PHÂN LOẠI TỪ VỰNG
+# ==========================================
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/borderline_review.csv
+
+# Cấu hình Claude Code riêng trên máy
+.claude/settings.local.json
+
+# Kiểm thử nhập từ điển chỉ dùng cục bộ
+/backend/src/scripts/import-dictionary.test.js
+BaoCaoPJ1.docx
+/backend/src/data/stardict_en_vi.txt
